@@ -1,0 +1,38 @@
+@font-face {
+    src: url("Courtline.ttf");
+    font-family: Courtline;
+}
+
+body {
+    margin: 0;
+    background: #283618;
+    color: white;
+    font-family: Courtline;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+h1 {
+    text-align: center;
+    font-size: 55px;
+    margin-top: -15px;
+    border: 2px solid whitesmoke;
+    background-color: white;
+    color: black;
+}
+
+#set-el {
+    margin-top: -15px;
+    font-size: 35px;
+}
+
+button {
+    background-color: #606c38;
+    border: 2px solid white;
+    border-radius: 100%;
+    font-style: italic;
+    color: white;
+}
